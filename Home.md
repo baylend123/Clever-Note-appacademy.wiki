@@ -27,4 +27,4 @@
  * a button that will email the contents of your notebook to you.
 
 
-![](https://github.com/baylend123/Clever-Note-appacademy/blob/main/frontend/public/images/Screen%20Shot%202021-03-29%20at%2011.19.54%20AM.png)
+![schema](https://github.com/baylend123/Clever-Note-appacademy/blob/main/frontend/public/images/Screen%20Shot%202021-03-29%20at%2011.19.54%20AM.png)
