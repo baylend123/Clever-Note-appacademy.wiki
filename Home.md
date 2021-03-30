@@ -2,8 +2,6 @@
 
 # MVP list
 
-# Link to database schema 
-[CLICK ME](https://lucid.app/lucidchart/7c516e78-a299-43e1-b54a-e4b0803d4f28/edit?page=0_0#)
 
 ### Account creation
 
